@@ -90,6 +90,12 @@ std_SAT (All statistics rounded to 2 decimals.)
 
 - analysis.py   — Python script containing all computations
 
+- best_math_schools.csv — Schools with average math ≥ 640, sorted by math score
+
+- top_10_schools.csv — Top 10 schools by total SAT score
+
+- largest_std_dev.csv — Borough with the largest standard deviation of total SAT, plus summary stats
+
 **Summary**
 
 This project provides:
